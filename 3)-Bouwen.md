@@ -289,3 +289,11 @@ Ditzelfde concept heb ik ook toegepast om een custom active state te maken voor 
 
 En dit ziet er uiteindelijk zo uit op mijn pagina:
 ![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/9e661ec2-c26a-4d5d-994e-59e88428adb1)
+
+# Performance
+
+Helaas waren alle image assets alleen in PNG formaat, en kon onze opdrachtgever deze niet in een ander formaat leveren. Image optimisation was daarom niet echt mogelijk. Wel heb ik op ieder image element een width en height attribuut toegevoegd, en heb ik lazy loading toegepast waar dit relevant was, zoals bijvoorbeeld in de ingredientCard components.
+
+```html
+<img src="<%= ingredient.asset %>" alt="<%= ingredient.name %>" loading="lazy" height="100" width="100"/>
+```
