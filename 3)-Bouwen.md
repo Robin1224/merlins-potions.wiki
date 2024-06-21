@@ -217,3 +217,18 @@ De `activeIngredientCard` elementen zien er als volgt uit, en zijn gewoon label 
   <!-- <%= ingredient.id %> -->
 </label>
 ```
+
+Met client side javascript zorg ik er vervolgens voor dat deze labels verborgen en getoond worden wanneer de checkboxes gecheckt zijn. Dit doe ik met eventListeners op de checkboxes:
+
+```js
+document
+  .querySelectorAll(".ingredients-list input[type=checkbox]")
+  .forEach((el) => {
+    el.addEventListener("change", function () {
+
+      if (this.checked) {
+        document.querySelector(`.active-grid label[for="${this.id}"]`).classList.remove("display-none")
+      } else {
+        document.querySelector(`.active-grid label[for="${this.id}"]`).classList.add("display-none")
+      };
+```
