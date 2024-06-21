@@ -1,1 +1,12 @@
-a
+In de analysefase heb ik in sprint 12 een gesprek gevoerd met de opdrachtgever. Hierbij kregen wij een erg uitgebreide casus, waarbij de opdracht in principe volledig uitgelegd was. We hadden als groep een kort gesprek met onze opdrachtgever om de details van onze opdracht verder te analyseren, en hieruit bleek dat de opdrachtgever naar het volgende op zoek was:
+
+Een web game, waarbij de gebruiker verschillende ingrediënten kan gebruiken om potions te brouwen. Er moet een lijst met ingrediënten uit de API gehaald worden en getoond, die de gebruiker kan klikken om toe te voegen aan zijn potion.
+
+Wanneer de gebruiker dan op een brouwen knop drukt, moet er een POST request uitgevoerd worden naar de API, die vervolgens een potion terugstuurt die deze ingrediënten maken.
+
+Als er geen potion gemaakt kan worden met de ingrediënten die de gebruiker ingevoerd heeft, moet er een fallback state zijn. Ook moet er een manier zijn voor gebruikers om te kunnen zien welke potions gemaakt kunnen worden en hoe.
+
+Het is belangrijk dat de UI pleasurable is, en dat alles op de pagina keyboard accessible is.
+
+De uitgebreide instructies staan in de notion:
+https://merlinstudio.notion.site/Merlin-s-Book-of-Potions-Assignment-8f2f9a270fc6490baaecd362139c628f
