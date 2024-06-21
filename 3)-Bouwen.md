@@ -182,3 +182,38 @@ Ten slotte voert het de `checkButtonsDisabled` function uit, wat ervoor zorgt da
 
 # Active ingredients
 
+In het midden van de pagina is een active ingredients grid. Wanneer een gebruiker een ingrediënt aanklikt, wordt het in de cauldron gestopt en komt het in het midden van het scherm tevoorschijn. Dit geeft meer duidelijkheid aan de gebruiker over welke ingrediënten actief zijn. Om progressive enhancement te proberen toe te passen heb ik ervoor gekozen om deze elementen een label element te maken die gelinkt staat aan de checkboxes onderin de pagina. Dit betekende echter wel dat deze elementen beiden in hetzelfde form element moesten staan, en dus heb ik uiteindelijk mijn hele pagina in een form element moeten zetten om mijn layout te kunnen behouden.
+
+De code voor deze grid ziet er als volgt uit:
+
+```html
+<div class="ingredients-active">
+  <div class="active-grid">
+    <% data.ingredients.forEach(ingredient => { %> 
+    <%- include('partials/activeIngredientCard', {ingredient: ingredient}) %> 
+    <% }) %>
+    <div class="empty-slot"></div>
+    <div class="empty-slot"></div>
+    <div class="empty-slot"></div>
+    <div class="empty-slot"></div>
+    <div class="empty-slot"></div>
+    <div class="empty-slot"></div>
+  </div>
+  <button type="submit">Brew Potion</button>
+</div>
+```
+
+Er staat via CSS een max width en height op de container, en een `overflow: hidden` property, waardoor de empty slots niet meer zichtbaar worden als er een ingredient toegevoegd wordt. Dit ziet er dan uiteindelijk zo uit:
+
+![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/d829019f-5152-4f39-9f32-98811562c1f8)
+![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/f0923873-d6ec-473b-9143-d89fc00c5097)
+![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/7939de54-f8f7-47d4-93ef-c7a57038181b)
+
+De `activeIngredientCard` elementen zien er als volgt uit, en zijn gewoon label elementen die gelinkt zijn aan de bijbehorende checkboxes met een `for` attribuut.
+
+```html
+<label for="input<%= ingredient.id %>" class="ingredient display-none">
+  <img src="<%= ingredient.asset %>" alt="<%= ingredient.name %>" height="100" width="100" />
+  <!-- <%= ingredient.id %> -->
+</label>
+```
