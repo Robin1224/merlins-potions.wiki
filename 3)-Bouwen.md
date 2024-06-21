@@ -233,7 +233,7 @@ document
       };
 ```
 
-# Custom focus state
+# Custom focus & active state
 
 Via CSS heb ik een custom focus state toegevoegd op mijn elementen. Ik kwam er al snel achter dat de checkboxes geen zichtbare focus state hebben, omdat deze verborgen zijn. Om ervoor te zorgen dat de focus wel zichtbaar werd, heb ik een custom focus state gemaakt voor op het label dat om de checkbox heen staat. Dit heb ik in de CSS gemaakt door middel van de `:focus-within` selector. De code hiervoor ziet er als volgt uit:
 
@@ -263,3 +263,29 @@ En het resultaat is als volgt:
 ![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/3f61a35d-f339-412a-897e-4e61543a932d)
 ![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/9ab7b7ea-c3cf-4a60-9843-a6c744ba59de)
 ![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/6c216a24-43e9-4606-9523-e0317d1cebbb)
+
+Ditzelfde concept heb ik ook toegepast om een custom active state te maken voor de checkboxes. Dit heb ik als volgt toegepast:
+
+```css
+.ingredient:has(input:checked) {
+  outline: none;
+  box-shadow: 0 0 0 4px var(--color-selected-ring);
+}
+
+.ingredient:has(input:checked)::after{
+  content:"";
+  height: var(--ingredient-size);
+  width: var(--ingredient-size);
+  border-radius: 0.5rem;
+  position: absolute;
+  background: rgb(206, 78, 130);
+  background: radial-gradient(
+    circle,
+    var(--color-selected-gradient-inner) 40%,
+    var(--color-selected-gradient-outer) 100%
+  );
+}
+```
+
+En dit ziet er uiteindelijk zo uit op mijn pagina:
+![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/9e661ec2-c26a-4d5d-994e-59e88428adb1)
