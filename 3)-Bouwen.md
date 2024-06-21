@@ -94,7 +94,7 @@ Het potionPage component rendert de verschillende pagina's, en zorgt ervoor dat 
 ```html
 <div class="potion-page <%= (potion.id == 0 ? "" : "display-none") %>" data-id=<%= potion.id %>>
   <div class="potion-title" style="background-color: <%= potion.color.rgba %>;">
-    <img src=<%= potion.asset %> alt=<%= potion.name %>>
+    <img src=<%= potion.asset %> alt=<%= potion.name %> width="200" height="200">
     <div>
       <h2><%= potion.name %></h2>
       <p><%= potion.description %></p>
