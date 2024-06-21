@@ -10,3 +10,10 @@ Het is belangrijk dat de UI pleasurable is, en dat alles op de pagina keyboard a
 
 De uitgebreide instructies staan in de notion:
 https://merlinstudio.notion.site/Merlin-s-Book-of-Potions-Assignment-8f2f9a270fc6490baaecd362139c628f
+
+# Debriefing
+
+Ook hebben we gezamenlijk een debriefing geschreven die wij hebben gebruikt om het gesprek te leiden, en deze hebben wij ook naar onze opdrachtgever gestuurd en hier hebben wij een positief oordeel op gekregen.
+
+Deze is hier te vinden:
+https://docs.google.com/document/d/1DjMof0K2hnSn9o_z1vrEvU9ACUPvj2kIFHQMKEhOH1E/edit?usp=sharing
