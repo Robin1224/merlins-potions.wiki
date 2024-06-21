@@ -261,3 +261,5 @@ Via CSS heb ik een custom focus state toegevoegd op mijn elementen. Ik kwam er a
 En het resultaat is als volgt:
 
 ![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/3f61a35d-f339-412a-897e-4e61543a932d)
+![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/9ab7b7ea-c3cf-4a60-9843-a6c744ba59de)
+![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/6c216a24-43e9-4606-9523-e0317d1cebbb)
