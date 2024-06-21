@@ -15,5 +15,7 @@ https://merlinstudio.notion.site/Merlin-s-Book-of-Potions-Assignment-8f2f9a270fc
 
 Ook hebben we gezamenlijk een debriefing geschreven die wij hebben gebruikt om het gesprek te leiden, en deze hebben wij ook naar onze opdrachtgever gestuurd en hier hebben wij een positief oordeel op gekregen.
 
+Wij hebben hierbij vrij algemene vragen gesteld, zoals bijvoorbeeld wie ons contactpunt was, wanneer de levering zou zijn, wie de doelgroep is voor het eindresultaat en wat de aanleiding was van het project. Deze hebben we vervolgens opgenomen in onze debriefing.
+
 Deze is hier te vinden:
 https://docs.google.com/document/d/1DjMof0K2hnSn9o_z1vrEvU9ACUPvj2kIFHQMKEhOH1E/edit?usp=sharing
