@@ -1,0 +1,1 @@
+Qua integreren was er in deze sprint niet veel te doen. Ik heb de website uiteindelijk live gezet via Render, en deze is te vinden op de link https://merlins-potions.onrender.com/ .
