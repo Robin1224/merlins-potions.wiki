@@ -232,3 +232,32 @@ document
         document.querySelector(`.active-grid label[for="${this.id}"]`).classList.add("display-none")
       };
 ```
+
+# Custom focus state
+
+Via CSS heb ik een custom focus state toegevoegd op mijn elementen. Ik kwam er al snel achter dat de checkboxes geen zichtbare focus state hebben, omdat deze verborgen zijn. Om ervoor te zorgen dat de focus wel zichtbaar werd, heb ik een custom focus state gemaakt voor op het label dat om de checkbox heen staat. Dit heb ik in de CSS gemaakt door middel van de `:focus-within` selector. De code hiervoor ziet er als volgt uit:
+
+```css
+.ingredient:focus-within, .ingredient:hover{
+  outline: none;
+  box-shadow: 0 0 0 4px var(--color-focus-ring);
+}
+
+.ingredient:focus-within::after, .ingredient:hover::after{
+  content:"";
+  height: var(--ingredient-size);
+  width: var(--ingredient-size);
+  border-radius: 0.5rem;
+  position: absolute;
+  background: rgb(206, 78, 130);
+  background: radial-gradient(
+    circle,
+    var(--color-focus-gradient-inner) 40%,
+    var(--color-focus-gradient-outer) 100%
+  );
+}
+```
+
+En het resultaat is als volgt:
+
+![image](https://github.com/Robin1224/proof-of-concept-2024/assets/81151231/3f61a35d-f339-412a-897e-4e61543a932d)
